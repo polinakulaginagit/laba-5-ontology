@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9/"
+     xml:base="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#влияет_на_рейтинг -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#влияет_на_рейтинг">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Обратная_связь"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Рейтинг_курса"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#имеет_результат -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#имеет_результат">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Студент"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Результат"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#контроллирует -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#контроллирует">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Куратор"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Прогресс_студента"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#подписан_на -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#подписан_на">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Студент"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Курсы"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#проходит_тест -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#проходит_тест">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Студент"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Тестирование"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#фиксирует -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#фиксирует">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Студент"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Прогресс_студента"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Администратор -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Администратор">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Роли_пользователей"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Аналитика_обучения -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Аналитика_обучения"/>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Вступительное -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Вступительное">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Тип"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Итоговое -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Итоговое">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Тип"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Качество_обучения -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Качество_обучения"/>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Куратор -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Куратор">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Роли_пользователей"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Курсы -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Курсы"/>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Лекции -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Лекции">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Курсы"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Направление_обучения -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Направление_обучения">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Курсы"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Обратная_связь -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Обратная_связь">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Качество_обучения"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Ограничение_по_времени -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Ограничение_по_времени">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Тестирование"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Прогресс_студента -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Прогресс_студента">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Аналитика_обучения"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Промежуточное -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Промежуточное">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Тип"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Результат -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Результат">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Тестирование"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Результаты_студентов -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Результаты_студентов">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Качество_обучения"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Рейтинг_курса -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Рейтинг_курса">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Аналитика_обучения"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Роли_пользователей -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Роли_пользователей"/>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Система_оценивания -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Система_оценивания"/>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Студент -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Студент">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Роли_пользователей"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Тестирование -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Тестирование">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Система_оценивания"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Тип -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Тип">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Тестирование"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Уровень_знаний -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Уровень_знаний">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Студент"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Цель_обучения -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Цель_обучения">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Студент"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Шкала_оценивания -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Шкала_оценивания">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/полина/ontologies/2025/11/untitled-ontology-9#Система_оценивания"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
